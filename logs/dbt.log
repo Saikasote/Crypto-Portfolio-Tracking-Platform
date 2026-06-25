@@ -1,0 +1,62 @@
+[0m12:45:03.348839 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA6FE3C950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA70120090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA701C2850>]}
+
+
+============================== 12:45:03.470436 | 67215ee6-6643-420e-9d47-4d87e56b49af ==============================
+[0m12:45:03.470436 [info ] [MainThread]: Running with dbt=1.11.11
+[0m12:45:03.471437 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Kasote\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt init portfolio_transformation', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m12:45:03.800660 [debug] [MainThread]: Starter project path: C:\Users\Kasote\Desktop\crypto_portfolio_dbt\.venv\Lib\site-packages\dbt\include\starter_project
+[0m12:45:03.885796 [info ] [MainThread]: 
+Your new dbt project "portfolio_transformation" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:45:03.886796 [info ] [MainThread]: Setting up your profile.
+[0m12:45:30.215821 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m12:45:30.215821 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m12:45:30.216851 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m12:47:37.224944 [error] [MainThread]: Encountered an error:
+
+[0m12:47:37.227284 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\Kasote\Desktop\crypto_portfolio_dbt\.venv\Lib\site-packages\dbt\cli\requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kasote\Desktop\crypto_portfolio_dbt\.venv\Lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kasote\Desktop\crypto_portfolio_dbt\.venv\Lib\site-packages\dbt\cli\main.py", line 488, in init
+    results = task.run()
+              ^^^^^^^^^^
+  File "C:\Users\Kasote\Desktop\crypto_portfolio_dbt\.venv\Lib\site-packages\dbt\task\init.py", line 346, in run
+    self.setup_profile(profile_name)
+  File "C:\Users\Kasote\Desktop\crypto_portfolio_dbt\.venv\Lib\site-packages\dbt\task\init.py", line 262, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+  File "C:\Users\Kasote\Desktop\crypto_portfolio_dbt\.venv\Lib\site-packages\dbt\task\init.py", line 179, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+  File "C:\Users\Kasote\Desktop\crypto_portfolio_dbt\.venv\Lib\site-packages\dbt\task\init.py", line 163, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kasote\Desktop\crypto_portfolio_dbt\.venv\Lib\site-packages\dbt\task\init.py", line 129, in generate_target_from_input
+    target[key] = click.prompt(
+                  ^^^^^^^^^^^^^
+  File "C:\Users\Kasote\Desktop\crypto_portfolio_dbt\.venv\Lib\site-packages\click\termui.py", line 218, in prompt
+    value = prompt_func(prompt)
+            ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kasote\Desktop\crypto_portfolio_dbt\.venv\Lib\site-packages\click\termui.py", line 201, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m12:47:37.228320 [debug] [MainThread]: Command `dbt init` failed at 12:47:37.228320 after 153.96 seconds
+[0m12:47:37.229296 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA6FFD3C90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA7037A650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA686A2950>]}
+[0m12:47:37.229296 [debug] [MainThread]: Flushing usage events
+[0m12:47:38.679174 [debug] [MainThread]: An error was encountered while trying to flush usage events

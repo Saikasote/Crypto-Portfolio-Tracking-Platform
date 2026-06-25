@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: databricks_bronze
+    catalog: workspace
+    schema: portfolio_tracker
+    tables:
+      - name: bronze_market_prices
+      - name: bronze_user_transactions
